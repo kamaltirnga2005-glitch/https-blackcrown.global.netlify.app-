@@ -1,0 +1,325 @@
+# BLACK CROWN MEDIA — Premium Website Code
+
+Save this file as:
+
+```html
+index.html
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLACK CROWN MEDIA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #000000, #111111, #1a1a1a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero {
+      max-width: 900px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .logo {
+      font-size: 22px;
+      letter-spacing: 3px;
+      color: gold;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 70px;
+      font-weight: 700;
+      background: linear-gradient(to right, gold, #ffffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #cccccc;
+      margin-bottom: 35px;
+      line-height: 1.8;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 38px;
+      background: gold;
+      color: black;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s ease;
+      box-shadow: 0 0 20px rgba(255,215,0,0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      background: white;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      width: 65px;
+      height: 65px;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(37,211,102,0.5);
+      z-index: 1000;
+      transition: 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 60px;
+      color: gold;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 35px;
+      border-radius: 25px;
+      backdrop-filter: blur(10px);
+      transition: 0.4s ease;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: gold;
+    }
+
+    .card h3 {
+      font-size: 28px;
+      color: gold;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 38px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      color: #cccccc;
+      line-height: 1.8;
+      margin-bottom: 10px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service-box {
+      background: #111111;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      transition: 0.3s ease;
+      border: 1px solid #222;
+    }
+
+    .service-box:hover {
+      transform: scale(1.05);
+      border-color: gold;
+    }
+
+    .service-box h4 {
+      color: gold;
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: #888;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 768px) {
+      h1 {
+        font-size: 42px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <img src="https://i.ibb.co/6R0x5LQ/black-crown-logo.png" alt="BLACK CROWN MEDIA Logo" style="width:160px; margin-bottom:25px; border-radius:20px; box-shadow:0 0 30px rgba(255,215,0,0.5);">
+    <div class="logo">👑 BLACK CROWN MEDIA</div>
+
+    <h1>Scaling Brands Beyond Limits</h1>
+
+    <p>
+      Luxury international marketing agency helping businesses generate high-quality leads, increase sales, and scale globally through powerful Meta Ads strategies.
+    </p>
+
+    <a class="btn" href="https://wa.me/917707922542">
+      🚀 Contact On WhatsApp
+    </a>
+  </div>
+</header>
+
+<section>
+  <h2 class="section-title">💼 Premium Packages</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Starter Package</h3>
+      <div class="price">$999</div>
+      <p>✔ Meta Ads Setup</p>
+      <p>✔ Facebook & Instagram Ads</p>
+      <p>✔ Lead Generation Campaigns</p>
+      <p>✔ Basic Optimization</p>
+    </div>
+
+    <div class="card">
+      <h3>Growth Package</h3>
+      <div class="price">$1500 - $2000</div>
+      <p>✔ Advanced Ad Strategy</p>
+      <p>✔ Audience Research</p>
+      <p>✔ Weekly Reports</p>
+      <p>✔ Scaling Campaigns</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium Package</h3>
+      <div class="price">$7000 - $9000</div>
+      <p>✔ Full Funnel Strategy</p>
+      <p>✔ Premium Lead Systems</p>
+      <p>✔ Dedicated Management</p>
+      <p>✔ Maximum ROI Campaigns</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">🚀 Our Services</h2>
+
+  <div class="services">
+
+    <div class="service-box">
+      <h4>Meta Ads</h4>
+      <p>High-converting Facebook & Instagram campaigns.</p>
+    </div>
+
+    <div class="service-box">
+      <h4>Lead Generation</h4>
+      <p>Get high-quality leads for your business.</p>
+    </div>
+
+    <div class="service-box">
+      <h4>Brand Scaling</h4>
+      <p>Scale your business globally with premium strategies.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">📩 Contact</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>BLACK CROWN MEDIA</h3>
+      <p>🌍 Global / Remote</p>
+      <p>📧 kamalparjapati2005@gmail.com</p>
+      <p>📲 WhatsApp: +91 7707922542</p>
+
+      <br>
+
+      <a class="btn" href="https://wa.me/917707922542">
+        Message Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 BLACK CROWN MEDIA — All Rights Reserved.
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/917707922542?text=Hi%20BLACK%20CROWN%20MEDIA%2C%20I%20want%20to%20grow%20my%20business" target="_blank">
+  💬
+</a>
+
+</body>
+</html>
+```
